@@ -1,0 +1,214 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "memory_search",
+      "description": "Search only append-only memory events whose step_id is strictly smaller than the current step. The runtime default and maximum top_k are 8.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "query"
+        ],
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1
+          },
+          "top_k": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 8,
+            "default": 8
+          },
+          "filters": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "game_id": {
+                "type": "string"
+              },
+              "episode_id": {
+                "type": "string"
+              },
+              "has_image": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "inspect_memory_image",
+      "description": "Inspect the image attached to a previously returned memory event.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "event_id"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mouse_click",
+      "description": "Click a uniquely identifiable semantic target; coordinates are forbidden.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target"
+        ],
+        "properties": {
+          "target": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mouse_drag",
+      "description": "Drag from one semantic object to another; coordinates are forbidden.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "target"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "keyboard_input",
+      "description": "Enter literal text into a semantic target.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "text"
+        ],
+        "properties": {
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string"
+          },
+          "submit": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mouse_scroll",
+      "description": "Scroll a semantic region in a direction and qualitative magnitude.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "direction",
+          "magnitude"
+        ],
+        "properties": {
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "direction": {
+            "enum": [
+              "up",
+              "down"
+            ]
+          },
+          "magnitude": {
+            "enum": [
+              "small",
+              "medium",
+              "large"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "key_press",
+      "description": "Press one named keyboard key.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "wait",
+      "description": "Wait for a bounded duration when the game is already progressing without input.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "duration_seconds"
+        ],
+        "properties": {
+          "duration_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 30
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+]

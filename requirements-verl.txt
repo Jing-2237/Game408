@@ -1,0 +1,3 @@
+-r requirements.txt
+transformers==5.18.0
+verl[fsdp] @ git+https://github.com/verl-project/verl.git@e8737af4c65a7be7e090da0f7299914a2c928f4b

@@ -1,6 +1,22 @@
 {
-  "dataset_manifest": null,
-  "base_model": null,
-  "stage": null,
-  "output_dir": null
+  "stage": "sft",
+  "gpus": 8,
+  "learning_rate": 1e-05,
+  "lora_rank": 64,
+  "lora_alpha": 128,
+  "seed": 42,
+  "max_context": 16384,
+  "data": "Jing2237/Game408-Data",
+  "split": "train",
+  "model": "Qwen/Qwen3.5-9B",
+  "adapter": null,
+  "output_dir": "runs/sft",
+  "epochs": 4,
+  "batch_size": 8,
+  "save_every": 500,
+  "expected_game_count": 42,
+  "held_out_games": null,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_new_tokens": 512
 }

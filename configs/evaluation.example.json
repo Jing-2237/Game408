@@ -1,5 +1,9 @@
 {
-  "checkpoint_manifest": null,
-  "model_config": null,
-  "output_dir": null
+  "mode": "offline",
+  "data": "Jing2237/Game408-Data",
+  "split": "test",
+  "model": "Jing2237/GameHunter-v1",
+  "action_evaluator": null,
+  "output_dir": "runs/eval-offline",
+  "max_new_tokens": 512
 }

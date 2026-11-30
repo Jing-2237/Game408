@@ -1,0 +1,29 @@
+{
+  "mode": "live",
+  "model": "Jing2237/GameHunter-v1",
+  "checkpoint_manifest": "checkpoints/val.json",
+  "tools": "configs/tools.json",
+  "judge": "evaluation.judge:judge",
+  "output_dir": "runs/eval-live",
+  "environment": {
+    "type": null,
+    "grounder": "evaluation.desktop:grounder",
+    "objective_checker": "evaluation.desktop:objective_checker",
+    "scripted_segment": null,
+    "games": {}
+  },
+  "expected_games": 12,
+  "expected_checkpoints": 83,
+  "agent_factory": null,
+  "require_judge": true,
+  "checkpoint_data": "Jing2237/Game408-Data",
+  "max_new_tokens": 512,
+  "memory": {
+    "recent_steps": 8,
+    "recall_events": 4,
+    "fold_steps": 16,
+    "summarizer": null
+  },
+  "low_quality_steps": 48,
+  "quality_threshold": 0.32
+}
