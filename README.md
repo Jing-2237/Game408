@@ -46,6 +46,18 @@ python -m evaluation.run --config configs/evaluation.example.json
 
 See the [training and evaluation guide](RUNBOOK.md) for launch commands, checkpoints, and scoring setup.
 
+## Repository layout
+
+GameHunter uses PyTorch for model training and inference. The distributed training pipeline uses verl, and the workflow configurations are stored as JSON.
+
+| Path | Contents |
+| --- | --- |
+| [`training/`](training/) | Student training, GRPO, OPD, and teacher selection |
+| [`evaluation/`](evaluation/) | Offline and live evaluation, desktop control, and scoring |
+| [`models/`](models/) | GameHunter model loading and generation |
+| [`data/`](data/) | Dataset preparation and validation |
+| [`configs/`](configs/) | Example training, evaluation, and tool configurations |
+
 ## Citation
 
 ```bibtex
