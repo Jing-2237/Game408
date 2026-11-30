@@ -1,0 +1,5 @@
+# Count the project site's source files in GitHub language statistics.
+docs/*.html -linguist-documentation
+docs/*.css -linguist-documentation
+docs/script.js -linguist-documentation
+docs/leaderboard.js -linguist-documentation
