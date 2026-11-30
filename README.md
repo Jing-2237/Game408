@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Game408</h1>
-  <p><strong>Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds</strong></p>
+  <h1>Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds</h1>
   <p>Jing Wang · Modi Jin · Shichao Chen</p>
   <p>
     <a href="https://arxiv.org/abs/2611.35460">Paper</a> ·
@@ -15,7 +14,9 @@
 
 ## Overview
 
-Game408 benchmarks agents on long-horizon tasks in narrative games. This repository provides code for training GameHunter, evaluating actions on recorded examples, and running interactive evaluations in desktop games.
+Game408 is a benchmark for agents that play narrative games. It covers **54 games**, **408 checkpoints**, and **more than 24,000 human-annotated reasoning and action records**. At each checkpoint, the agent starts from a defined game state and works toward an objective. It can use the current screen and clues gathered earlier to decide what to do next.
+
+**GameHunter** is the vision-language agent developed for Game408. It uses screenshots and interaction history to choose semantic actions such as clicking an object or dragging an item. This repository includes GameHunter training, offline evaluation against recorded actions, and live desktop evaluation with per-step scoring.
 
 ## Installation
 
