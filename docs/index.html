@@ -11,7 +11,7 @@
   <title>Game408 · From clues to actions</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/fonts/barlow-condensed-800-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
   <script src="cases.js?v=7" defer></script>
   <script src="script.js?v=8" defer></script>
   <script src="leaderboard.js?v=2" defer></script>
@@ -74,11 +74,7 @@
       <div class="section-heading">
         <h2 id="abstract-title" data-zh="摘要">Abstract</h2>
       </div>
-      <div class="abstract-text">
-        <p data-zh="在长程叙事推理游戏中，智能体需要整合线索、回忆先前的信息、收集证据，并通过具体行动推进剧情。交互中的推理与执行相互依赖，仅凭共同的结果信号，很难区分失败源于意图判断错误，还是动作执行失误。">Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution.</p>
-        <p data-zh="为此，我们构建了游戏推理数据集 Game408，涵盖 54 款游戏、408 个存档点和超过 2.4 万条人工推理与动作记录，为训练提供细粒度监督。在此基础上，我们提出 GameHunter。模型先通过监督微调学习生成推理与动作，再通过动作自举训练将两者阶段性解耦，集中学习如何执行既定意图。随后，模型在自主交互轨迹上进行局部蒸馏，联合训练推理与动作，使两者在持续交互中保持协调。">To address this problem, we construct Game408, a dataset for game reasoning that provides fine-grained supervision across 54 games, 408 checkpoints, and over 24K human reasoning and action records. Building on Game408, we introduce GameHunter. Supervised fine-tuning establishes reasoning and action generation, followed by stage-wise decoupling through action bootstrapping to focus on execution. Local distillation on autonomous trajectories then jointly trains reasoning and actions for sustained coordination.</p>
-        <p data-zh="实验表明，在长程推理游戏中，GameHunter 的任务完成率和动作选择准确率均优于参与比较的通用模型和现有游戏智能体。消融实验也验证了阶段性解耦和局部蒸馏对自主轨迹生成的作用。">Experiments show that GameHunter outperforms general-purpose models and existing game agents in both task completion rate and action selection accuracy on long-horizon reasoning games. Ablations validate the effectiveness of stage-wise decoupling and local distillation for autonomous trajectory generation.</p>
-      </div>
+      <p class="abstract-text" data-zh="在长程叙事推理游戏中，智能体需要整合线索、回忆先前的信息、收集证据，并通过具体行动推进剧情。交互中的推理与执行相互依赖，仅凭共同的结果信号，很难区分失败源于意图判断错误，还是动作执行失误。为此，我们构建了游戏推理数据集 Game408，涵盖 54 款游戏、408 个存档点和超过 2.4 万条人工推理与动作记录，为训练提供细粒度监督。在此基础上，我们提出 GameHunter。模型先通过监督微调学习生成推理与动作，再通过动作自举训练将两者阶段性解耦，集中学习如何执行既定意图。随后，模型在自主交互轨迹上进行局部蒸馏，联合训练推理与动作，使两者在持续交互中保持协调。实验表明，在长程推理游戏中，GameHunter 的任务完成率和动作选择准确率均优于参与比较的通用模型和现有游戏智能体。消融实验也验证了阶段性解耦和局部蒸馏对自主轨迹生成的作用。">Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution. To address this problem, we construct Game408, a dataset for game reasoning that provides fine-grained supervision across 54 games, 408 checkpoints, and over 24K human reasoning and action records. Building on Game408, we introduce GameHunter. Supervised fine-tuning establishes reasoning and action generation, followed by stage-wise decoupling through action bootstrapping to focus on execution. Local distillation on autonomous trajectories then jointly trains reasoning and actions for sustained coordination. Experiments show that GameHunter outperforms general-purpose models and existing game agents in both task completion rate and action selection accuracy on long-horizon reasoning games. Ablations validate the effectiveness of stage-wise decoupling and local distillation for autonomous trajectory generation.</p>
       <a class="figure-link" href="https://arxiv.org/abs/2611.35460" data-zh="在 arXiv 阅读论文">Read the paper on arXiv</a>
     </section>
 
