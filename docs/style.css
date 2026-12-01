@@ -83,6 +83,13 @@ main :is(h2, h3, h4, .hero-deck strong, .criteria dt, .scoring-example figcaptio
   vertical-align: -.08em;
   background: url("assets/mascot/guide.webp") center / contain no-repeat;
 }
+.paper-authors, .paper-affiliations { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: .2rem 1.25rem; }
+.paper-authors { margin-top: 1rem; font-weight: 650; }
+.paper-authors > span { white-space: nowrap; }
+.paper-authors a { text-decoration-color: var(--line); }
+.paper-authors a:hover { text-decoration-color: var(--gold); }
+.paper-authors sup, .paper-affiliations sup, .author-note sup { color: var(--gold); }
+.paper-affiliations, .author-note { margin-top: .35rem; color: var(--muted); font-size: .9rem; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .48rem; margin-top: .95rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.55rem; padding: .55rem .9rem; border: 1px solid transparent; border-radius: .14rem; font-size: .9rem; font-weight: 680; line-height: 1.25; text-decoration: none; }
 .primary { background: var(--cta); border-color: #d1505e; color: #fff5ef; }
@@ -100,6 +107,11 @@ main :is(h2, h3, h4, .hero-deck strong, .criteria dt, .scoring-example figcaptio
 .section-heading h2 { font: 700 clamp(2.4rem, 5.9vw, 4.6rem)/.98 var(--display); letter-spacing: .008em; text-transform: uppercase; }
 .section-heading > p { max-width: 66ch; color: var(--muted); line-height: 1.55; }
 [lang="zh-CN"] .section-heading h2 { font-family: var(--sans); font-size: clamp(1.95rem, 4.9vw, 3.25rem); line-height: 1.13; letter-spacing: -.04em; }
+.abstract-text { max-width: 80ch; line-height: 1.75; }
+.abstract-text p + p, #abstract .figure-link { margin-top: .85rem; }
+.citation-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.citation-block { margin: 0; padding: 1rem 1.25rem; border: 1px solid var(--line); background: var(--panel); white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
+.citation-status:not(:empty) { margin-top: .5rem; color: var(--gold); }
 .protocol-layout { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); align-items: start; gap: clamp(1rem, 4vw, 3.5rem); }
 .criteria { border-top: 1px solid var(--line); }
 .criteria > div { display: grid; grid-template-columns: minmax(7.4rem, .85fr) minmax(0, 2.15fr); gap: .7rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }

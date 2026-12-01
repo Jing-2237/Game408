@@ -239,6 +239,7 @@ function changeDecision(index) {
 function renderLanguage() {
   document.documentElement.lang = language ? "zh-CN" : "en";
   document.title = translations[language].title;
+  element("citation-status").textContent = "";
   for (const { node, field, values } of translatable) node[field] = values[language];
   languageButton.textContent = language ? "English" : "中文";
   languageButton.lang = language ? "en" : "zh-CN";
@@ -276,6 +277,26 @@ languageButton.addEventListener("click", () => {
   }
   renderLanguage();
 });
+
+const copyCitation = element("copy-citation");
+if (navigator.clipboard?.writeText) {
+  copyCitation.hidden = false;
+  copyCitation.addEventListener("click", async () => {
+    const bibtex = element("bibtex");
+    const status = element("citation-status");
+    try {
+      await navigator.clipboard.writeText(bibtex.textContent);
+      status.textContent = language ? "已复制 BibTeX。" : "BibTeX copied.";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(bibtex);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = language ? "已选中引用，请使用系统复制命令。" : "Citation selected. Use your system’s copy command.";
+    }
+  });
+}
 
 renderLanguage();
 languageButton.hidden = false;
