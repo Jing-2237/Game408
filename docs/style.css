@@ -107,7 +107,7 @@ main :is(h2, h3, h4, .hero-deck strong, .criteria dt, .scoring-example figcaptio
 .section-heading h2 { font: 700 clamp(2.4rem, 5.9vw, 4.6rem)/.98 var(--display); letter-spacing: .008em; text-transform: uppercase; }
 .section-heading > p { max-width: 66ch; color: var(--muted); line-height: 1.55; }
 [lang="zh-CN"] .section-heading h2 { font-family: var(--sans); font-size: clamp(1.95rem, 4.9vw, 3.25rem); line-height: 1.13; letter-spacing: -.04em; }
-.abstract-text { max-width: 80ch; line-height: 1.75; text-align: justify; }
+.abstract-text { line-height: 1.75; text-align: justify; }
 #abstract .figure-link { margin-top: .85rem; }
 .citation-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
 .citation-block { margin: 0; padding: 1rem 1.25rem; border: 1px solid var(--line); background: var(--panel); white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
