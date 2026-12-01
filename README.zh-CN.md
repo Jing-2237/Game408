@@ -1,10 +1,25 @@
-# Game408
+<div align="center">
 
-**长程叙事游戏世界中从线索到动作的深度推理**
+<h1>Game408：长程叙事游戏世界中从线索到动作的深度推理</h1>
 
-[项目主页](https://jing-2237.github.io/Game408/) · [评测规则](#评测规则) · [任务浏览](https://jing-2237.github.io/Game408/#arena) · [代码目录](#代码目录) · [English](README.md)
+[**Jing Wang**](https://openreview.net/profile?id=~Jing_Wang145)<sup>1,&#42;</sup> · [**Modi Jin**](https://openreview.net/profile?id=~Modi_Jin1)<sup>1,&#42;</sup> · [**Shichao Chen**](https://openreview.net/profile?id=~Shichao_Chen3)<sup>2</sup>
 
-![Game408 论文 teaser](docs/assets/game408-cover.webp)
+<sup>1</sup> 南开大学 · <sup>2</sup> 中国科学院自动化研究所
+
+<sup>&#42;</sup> 共同第一作者
+
+[English](README.md) | **简体中文**
+
+<a href="https://arxiv.org/abs/2611.35460"><img src="assets/readme/paper.svg" alt="Paper: 2611.35460"></a>
+<a href="https://jing-2237.github.io/Game408/"><img src="assets/readme/project-page.svg" alt="Project: Page"></a>
+<a href="https://huggingface.co/datasets/Jing2237/Game408-Data"><img src="assets/readme/dataset.svg" alt="Dataset: Game408"></a>
+<a href="https://huggingface.co/Jing2237/GameHunter-v1"><img src="assets/readme/model.svg" alt="Model: GameHunter"></a>
+
+<a href="https://jing-2237.github.io/Game408/"><img src="docs/assets/game408-cover.webp" alt="Game408 封面" width="100%"></a>
+
+</div>
+
+[评测规则](#评测规则) · [任务浏览](https://jing-2237.github.io/Game408/#arena) · [代码目录](#代码目录)
 
 智能体能否想起几个场景前见过的线索，并据此决定下一步？Game408 在二维叙事和解谜游戏中评测这个问题。每轮从带有明确目标的剧情存档点开始，既记录目标是否完成，也检查每一步动作能否由当时掌握的证据支持。
 

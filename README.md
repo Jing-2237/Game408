@@ -1,15 +1,22 @@
 <div align="center">
-  <h1>Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds</h1>
-  <p>Jing Wang · Modi Jin · Shichao Chen</p>
-  <p>
-    <a href="https://arxiv.org/abs/2611.35460">Paper</a> ·
-    <a href="https://jing-2237.github.io/Game408/">Project Page</a> ·
-    <a href="https://huggingface.co/datasets/Jing2237/Game408-Data">Dataset</a> ·
-    <a href="https://huggingface.co/Jing2237/GameHunter-v1">Model Weights</a>
-  </p>
-  <a href="https://jing-2237.github.io/Game408/">
-    <img src="docs/assets/game408-cover.webp" width="880" alt="Game408 cover with a pixel-art character surrounded by game artwork">
-  </a>
+
+<h1>Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds</h1>
+
+[**Jing Wang**](https://openreview.net/profile?id=~Jing_Wang145)<sup>1,&#42;</sup> · [**Modi Jin**](https://openreview.net/profile?id=~Modi_Jin1)<sup>1,&#42;</sup> · [**Shichao Chen**](https://openreview.net/profile?id=~Shichao_Chen3)<sup>2</sup>
+
+<sup>1</sup> Nankai University · <sup>2</sup> Institute of Automation, Chinese Academy of Sciences
+
+<sup>&#42;</sup> Equal contribution
+
+**English** | [简体中文](README.zh-CN.md)
+
+<a href="https://arxiv.org/abs/2611.35460"><img src="assets/readme/paper.svg" alt="Paper: 2611.35460"></a>
+<a href="https://jing-2237.github.io/Game408/"><img src="assets/readme/project-page.svg" alt="Project: Page"></a>
+<a href="https://huggingface.co/datasets/Jing2237/Game408-Data"><img src="assets/readme/dataset.svg" alt="Dataset: Game408"></a>
+<a href="https://huggingface.co/Jing2237/GameHunter-v1"><img src="assets/readme/model.svg" alt="Model: GameHunter"></a>
+
+<a href="https://jing-2237.github.io/Game408/"><img src="docs/assets/game408-cover.webp" alt="Game408 cover with a pixel-art character surrounded by game artwork" width="100%"></a>
+
 </div>
 
 ## Overview
