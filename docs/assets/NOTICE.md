@@ -31,6 +31,6 @@ The game-selection artwork uses the official Steam library capsules for these re
 | `steam/meaning.webp` | [Follow the Meaning](https://store.steampowered.com/app/2720280/) |
 | `steam/incidents.webp` | [Unforeseen Incidents](https://store.steampowered.com/app/501790/) |
 
-The MIT License covers the website code. The paper figures, dataset excerpts, and third-party artwork, screenshots, and trademarks are outside that license. Third-party material remains subject to the rights of its respective owners.
+The website code is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). The paper figures, dataset excerpts, and third-party artwork, screenshots, and trademarks are outside that license. Third-party material remains subject to the rights of its respective owners.
 
 Barlow Condensed is distributed under the [SIL Open Font License](fonts/OFL.txt).

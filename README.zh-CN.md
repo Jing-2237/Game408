@@ -97,4 +97,8 @@ python -m evaluation.run configs/scoring.example.json
 
 在仓库根目录运行 `python -m http.server 8000 --directory docs`，即可打开[本地预览](http://localhost:8000)。
 
-主页代码采用 [MIT 许可证](LICENSE)。论文插图、录屏截图和 Steam 封面的来源见[素材署名](docs/assets/NOTICE.md)。
+## 许可证
+
+### [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)
+
+[协议全文](LICENSE) · [论文插图、录屏截图和 Steam 封面署名](docs/assets/NOTICE.md)

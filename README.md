@@ -113,4 +113,6 @@ GameHunter uses PyTorch for model training and inference. The distributed traini
 
 ## License
 
-See the [MIT License](LICENSE) and [figure and artwork credits](https://github.com/Jing-2237/Game408/blob/main/docs/assets/NOTICE.md).
+### [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)
+
+[Full license text](LICENSE) · [Figure and artwork credits](docs/assets/NOTICE.md)
